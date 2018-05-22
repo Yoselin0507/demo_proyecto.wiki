@@ -1,8 +1,12 @@
-#Indice
-1. [Introduccion](https://github.com/Yoselin0507/demo_proyecto/wiki/1.Introduccion)
-    1. Descripcion de la empresa
-    2. Descripcion del problema.
-    3. Descripcion de ;a propuesta.
-2. Diseño del proyecto
-    1. Diseño de la base de datos
-    2. Diseño e interfaces para la aplicación de escritorio
+# INDICE
+      1. PORTADA
+      2. CÓDIGO DE ÉTICA Y CONDUCTA
+      3. INTRODUCCIÓN
+      4. ANTECEDENTES
+      5. ATRIBUTOS
+      6. MISIÓN Y VISIÓN
+      7. ESTRUCTURA ORGÁNICA
+      8. ORGANIGRAMA
+      9. DESCRIPCIÓN DE FUNCIONES O ÁREAS
+      10. GLOSARIO
+      11. FIRMAS DE AUTORIZACIÓN Y REVISIÓN# 
